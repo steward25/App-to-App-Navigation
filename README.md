@@ -24,3 +24,6 @@ startActivity(intent)
 1. Build and install **App 1**.
 2. Build and install **App 2**.
 3. Launch **App 2** and click "Go to App 1".
+
+https://github.com/user-attachments/assets/d35590e4-4dc2-44df-9cb5-0fc39598645c
+
